@@ -1,0 +1,15 @@
+{
+ "version": "0.2",
+ "size": 36689179,
+ "parts": [
+  "app-0.2-1.bin",
+  "app-0.2-2.bin",
+  "app-0.2-3.bin",
+  "app-0.2-4.bin"
+ ],
+ "rounds": 2000000,
+ "salt": "rCZ5dLLmNGTp0eEFpvWj4Q==",
+ "iv": "3me+U73I25wx1kA8",
+ "checkIv": "pEAhKXuI42XkNLZe",
+ "check": "TOrr609qUzgzcJLT9i2DbLmh5vBrWEI="
+}
