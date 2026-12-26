@@ -29,6 +29,7 @@ progress{width:100%;height:10px;accent-color:var(--hot)}
 small{color:#cfe3d5;font-size:14px}
 ol,ul{margin:0;padding-left:1.25em}li{margin-bottom:10px;max-width:62ch}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(28px,5vw,64px)}
+h3{font-size:19px;line-height:1.3;margin:0 0 10px}.steps{margin:26px 0;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}.steps ol+p{margin-top:14px}
 .pale{background:var(--pale)}
 .warn{font-weight:600}
 footer{color:var(--soft);font-size:15px}a{color:inherit}
@@ -68,14 +69,40 @@ footer{color:var(--soft);font-size:15px}a{color:inherit}
 <div><h2>Telepítés</h2><ol>
 <li>Írd be a kódot, és nyomd meg a Letöltés gombot. A fájl körülbelül 37 MB, ezért Wi-Fi ajánlott.</li>
 <li>Nyisd meg a letöltött fájlt az értesítésből vagy a Letöltések mappából.</li>
-<li>Ha az Android rákérdez, engedélyezd a telepítést ebből a forrásból.</li>
+<li>Ha az Android nem engedi, kövesd a <a href="#engedely">lenti lépéseket</a>.</li>
 <li>Regisztrálj e-mail-címmel, majd csatlakozz a szervezőtől kapott 8 jegyű kóddal. Ez nem ugyanaz, mint a letöltési kód.</li></ol></div>
 <div><h2>Ha nem indul a letöltés</h2><ul>
 <li>Az oldalt Chrome-ban nyisd meg. A Messenger és a Facebook beépített böngészője gyakran nem engedi a letöltést.</li>
 <li>A kódban a kis- és nagybetűk, valamint az írásjelek is számítanak.</li>
 <li>iPhone-ra egyelőre nincs változat.</li></ul></div>
 </div></section>
-<section class="band pale"><div class="in two">
+<section class="band pale" id="engedely"><div class="in">
+<h2>Ha az Android nem engedi telepíteni</h2>
+<p>Az app nem a Play Áruházból jön, ezért a telefon rákérdezhet vagy leállíthatja a telepítést. Csak azt a lépést csináld meg, amelyikre szükség van. A menük neve telefononként kissé eltérhet.</p>
+<div class="two steps">
+<div><h3>Ismeretlen alkalmazás engedélyezése</h3><p>Ez a legtöbb telefonon elég.</p><ol>
+<li>A figyelmeztetésnél nyomd meg a <b>Beállítások</b> gombot.</li>
+<li>Kapcsold be az <b>Engedélyezés ebből a forrásból</b> lehetőséget.</li>
+<li>Lépj vissza, és nyomd meg a <b>Telepítés</b> gombot.</li></ol>
+<p>Ha nem jelenik meg a gomb, keress rá a Beállításokban erre: <b>Ismeretlen alkalmazások telepítése</b>. Ott a Chrome-ot engedélyezd, vagy a Fájlok appot, ha onnan nyitod meg a fájlt.</p></div>
+<div><h3>Samsung: Autoblokkoló</h3><ol>
+<li>Nyisd meg: <b>Beállítások</b>, majd <b>Biztonság és adatvédelem</b>.</li>
+<li>Koppints az <b>Autoblokkoló</b> sorra, és kapcsold ki.</li>
+<li>Telepítsd az appot.</li>
+<li>Kapcsold vissza az Autoblokkolót.</li></ol></div>
+<div><h3>Play Protect figyelmeztetés</h3><ol>
+<li>Ha a telefon ellenőrzést ajánl fel, engedd lefutni.</li>
+<li>Ha utána is figyelmeztet, nyisd le a <b>További részletek</b> részt, és válaszd a <b>Telepítés mindenképpen</b> lehetőséget.</li>
+<li>Ha ilyen lehetőség nincs, nyisd meg a Play Áruházat, koppints a profilképedre, majd a <b>Play Protect</b> és a <b>Beállítások</b> pontra. Kapcsold ki az alkalmazások átvizsgálását, telepíts, majd rögtön kapcsold vissza.</li></ol></div>
+<div><h3>Nem ellenőrzött fejlesztő</h3><p>Az újabb Android ezt is jelezheti. Ilyenkor egyszer 24 órát várni kell, ezért ne az indulás napjára hagyd a telepítést.</p><ol>
+<li>A Beállításokban, a telefon névjegyénél koppints hétszer a <b>Buildszám</b> sorra.</li>
+<li>A <b>Fejlesztői beállítások</b> között engedélyezd a nem ellenőrzött fejlesztők alkalmazásait.</li>
+<li>Kövesd a telefon lépéseit, majd 24 óra múlva erősítsd meg, és telepíts.</li></ol></div>
+</div>
+<p class="warn">Telepítés után kapcsold vissza az Autoblokkolót és a Play Protectet, ha kikapcsoltad.</p>
+<p>Csak erről az oldalról telepítsd az appot. Ha valaki telefonon vagy üzenetben sürget, hogy kapcsold ki a védelmet, ne tedd meg.</p>
+</div></section>
+<section class="band"><div class="in two">
 <div><h2>Mit rögzít az app</h2><ul>
 <li>Csak akkor naplózza a helyzetedet, ha te elindítod. Közben végig értesítés látszik.</li>
 <li>Közös keresésben a keresés Adminja élőben látja a neved, a helyzeted és a megtett utadat. A többi felhasználó nem.</li>
